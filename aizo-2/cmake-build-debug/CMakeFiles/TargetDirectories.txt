@@ -1,0 +1,3 @@
+/Users/annakuras/CLionProjects/aizo-2/cmake-build-debug/CMakeFiles/aizo_2.dir
+/Users/annakuras/CLionProjects/aizo-2/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/annakuras/CLionProjects/aizo-2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
